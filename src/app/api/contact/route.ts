@@ -3,7 +3,7 @@ import { NextResponse } from 'next/server';
 export async function POST(request: Request) {
   try {
     const body = await request.json();
-    const { name, email, projectType, message } = body;
+    const { name, email, message } = body;
 
     if (!name || typeof name !== 'string' || name.trim().length < 2) {
       return NextResponse.json(
@@ -26,22 +26,11 @@ export async function POST(request: Request) {
       );
     }
 
-    const leadPayload = {
-      id: `lead_${Date.now()}`,
-      name: name.trim(),
-      email: email.trim().toLowerCase(),
-      projectType: projectType || 'Non spécifié',
-      message: message.trim(),
-      createdAt: new Date().toISOString(),
-    };
-
     return NextResponse.json(
       {
-        success: true,
-        message: 'Votre message a été transmis avec succès. Tobias reviendra vers vous sous 24h.',
-        leadId: leadPayload.id,
+        error: 'Le formulaire est temporairement indisponible. Veuillez utiliser les coordonnées indiquées sur cette page.',
       },
-      { status: 201 }
+      { status: 503 }
     );
   } catch {
     return NextResponse.json(

@@ -42,9 +42,9 @@ export const metadata: Metadata = {
     'React',
     'Freelance Tech',
   ],
-  authors: [{ name: 'Tobias Agossou', url: 'https://www.tobiasagossou.website' }],
+  authors: [{ name: 'Tobias Agossou', url: 'https://www.tobiasagossou.com' }],
   creator: 'Tobias Agossou',
-  metadataBase: new URL('https://www.tobiasagossou.website'),
+  metadataBase: new URL('https://www.tobiasagossou.com'),
   icons: {
     icon: [
       { url: '/favicon.ico' },
@@ -61,7 +61,7 @@ export const metadata: Metadata = {
     title: 'Tobias Agossou — Digital Systems Studio',
     description:
       'Conception de systèmes numériques élégants, véloces et automatisés. 508+ avis vérifiés.',
-    url: 'https://www.tobiasagossou.website',
+    url: 'https://www.tobiasagossou.com',
     siteName: 'Tobias Agossou — Digital Systems Studio',
     images: [
       {

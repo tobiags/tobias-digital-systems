@@ -50,7 +50,7 @@ export default function MentionsLegalesPage() {
             <p className="mb-3">
               Le présent site internet accessible à l&apos;adresse{' '}
               <strong className="text-text-main font-semibold">
-                https://www.tobiasagossou.website
+                https://www.tobiasagossou.com
               </strong>{' '}
               est édité et administré par :
             </p>
@@ -133,7 +133,7 @@ export default function MentionsLegalesPage() {
             <p>
               Tout litige en relation avec l&apos;utilisation du site{' '}
               <strong className="text-text-main font-semibold">
-                https://www.tobiasagossou.website
+                https://www.tobiasagossou.com
               </strong>{' '}
               est soumis au droit français et européen. À défaut de résolution amiable, les tribunaux compétents seront saisis conformément aux règles de procédure civile.
             </p>
