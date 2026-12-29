@@ -91,10 +91,10 @@ export function Contact() {
                   CANAL DIRECT EMAIL
                 </div>
                 <Link
-                  href="mailto:contact@tobias-agossou.com"
+                  href="mailto:contact@tobiasagossou.com"
                   className="group text-base font-semibold text-text-main hover:text-accent transition-colors inline-flex items-center gap-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded-sm"
                 >
-                  <span>contact@tobias-agossou.com</span>
+                  <span>contact@tobiasagossou.com</span>
                   <ArrowUpRight className="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
                 </Link>
               </div>

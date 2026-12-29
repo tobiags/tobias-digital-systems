@@ -72,7 +72,7 @@ export default function ConfidentialitePage() {
                 <span className="text-text-muted">Activité :</span> Digital Systems Studio — Ingénierie &amp; Architecture Web
               </li>
               <li>
-                <span className="text-text-muted">Contact référent données :</span> contact@tobiasagossou.website
+                <span className="text-text-muted">Contact référent données :</span> contact@tobiasagossou.com
               </li>
             </ul>
           </section>
@@ -198,7 +198,7 @@ export default function ConfidentialitePage() {
               Pour exercer l&apos;un de ces droits, vous pouvez adresser votre demande accompagnée d&apos;un justificatif d&apos;identité à :
             </p>
             <div className="font-mono text-xs bg-surface-2 p-4 rounded border border-border-subtle text-text-main inline-block">
-              contact@tobiasagossou.website
+              contact@tobiasagossou.com
             </div>
             <p className="mt-4 text-xs text-text-muted">
               Si vous estimez, après nous avoir contactés, que vos droits ne sont pas respectés, vous disposez du droit d&apos;introduire une réclamation auprès de l&apos;autorité de contrôle compétente (en France : CNIL — 3 Place de Fontenoy, 75007 Paris — www.cnil.fr).

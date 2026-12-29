@@ -65,7 +65,7 @@ export default function MentionsLegalesPage() {
                 <span className="text-text-muted">Statut professionnel :</span> Entrepreneur individuel / Profession libérale indépendante
               </li>
               <li>
-                <span className="text-text-muted">Contact direct :</span> contact@tobiasagossou.website
+                <span className="text-text-muted">Contact direct :</span> contact@tobiasagossou.com
               </li>
               <li>
                 <span className="text-text-muted">Directeur de la publication :</span> Tobias Agossou
